@@ -1,0 +1,30 @@
+.scene {
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  /* background-color: red; */
+  height: 80vh;
+  display: none;
+}
+
+.start {
+  display: flex;
+  font-size: large;
+  height: 100vh;
+  justify-content: center;
+}
+
+.startbutton {
+  color: green;
+  background-color: red;
+  border: none;
+}
+
+.landingtext {
+  display: flex;
+  background-color: orange;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
